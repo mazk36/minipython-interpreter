@@ -1,0 +1,7 @@
+minipython
+minipython.exe
+*.o
+*.obj
+*.out
+a.out
+*.exe
